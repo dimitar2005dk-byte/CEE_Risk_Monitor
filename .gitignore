@@ -1,0 +1,18 @@
+# Тайни ключове
+.env
+*.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+.venv/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Данни
+cee_risk_data_backup.csv
+CEE Risk Monitor - Project notes.pdf

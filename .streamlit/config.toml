@@ -1,0 +1,14 @@
+# Настройки на Streamlit за CEE Risk Monitor
+
+[theme]
+base = "dark"
+backgroundColor = "#0b1220"          # много тъмносин фон
+secondaryBackgroundColor = "#141d30" # фон на списъци и карти
+textColor = "#e6eaf2"                # светъл текст
+primaryColor = "#7fb8d8"             # акцентен цвят (мек син)
+
+[browser]
+gatherUsageStats = false             # не изпращай статистика за ползването
+
+[server]
+headless = true
